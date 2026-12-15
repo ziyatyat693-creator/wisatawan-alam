@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata Alam Sembalun - Lembah Rinjani, Lombok Timur</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="brand">Sembalun<span>Alam</span></a>
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#destinasi">Destinasi</a></li>
+                    <li><a href="#tips">Tips Wisata</a></li>
+                    <li><a href="#lokasi">Lokasi & Cuaca</a></li>
+                </ul>
+                <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-box">
+            <span class="tag">Kec. Sembalun, Kab. Lombok Timur • NTB</span>
+            <h1>Pesona Alam Lembah Sembalun di Kaki Gunung Rinjani</h1>
+            <p>Panduan destinasi bukit sunrise, padang savana, agrowisata, dan jalur pendakian di dataran tinggi Sembalun.</p>
+            <div class="hero-actions">
+                <a href="#destinasi" class="btn-main">Jelajahi Destinasi</a>
+                <a href="#lokasi" class="btn-outline">Info Lokasi</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="destinasi" class="section">
+        <div class="container">
+            <div class="heading">
+                <h2>Destinasi Alam Unggulan Sembalun</h2>
+                <p>Pilih kategori wisata alam untuk menyaring destinasi sesuai minat perjalanan Anda.</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="bukit">Bukit & Sunrise</button>
+                <button class="filter-btn" data-filter="savana">Savana & Agro</button>
+                <button class="filter-btn" data-filter="pendakian">Jalur Rinjani</button>
+            </div>
+
+            <div class="dest-grid" id="destGrid">
+                <article class="dest-card" data-category="bukit">
+                    <span class="badge">Bukit & Sunrise</span>
+                    <h3>Bukit Selong</h3>
+                    <p>Spot populer melihat matahari terbit dan hamparan petak sawah warna-warni dari ketinggian di Sembalun Lawang.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> 04.30 - 18.00 WITA</span>
+                        <span><i class="fas fa-mountain"></i> ±1.800 mdpl</span>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-category="bukit">
+                    <span class="badge">Bukit & Sunrise</span>
+                    <h3>Bukit Pergasingan</h3>
+                    <p>Jalur trekking singkat menuju puncak bukit dengan panorama lembah Sembalun dan siluet puncak Rinjani.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> Buka 24 Jam (Camping)</span>
+                        <span><i class="fas fa-hiking"></i> 2-3 Jam Trek</span>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-category="savana">
+                    <span class="badge">Savana & Agro</span>
+                    <h3>Savana Propok & Dandaun</h3>
+                    <p>Padang rumput luas berbukit yang menghijau saat musim hujan dan keemasan saat musim kemarau.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> 06.00 - 17.30 WITA</span>
+                        <span><i class="fas fa-camera"></i> Spot Foto & Camping</span>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-category="savana">
+                    <span class="badge">Savana & Agro</span>
+                    <h3>Kebun Stroberi & Kopi Sembalun</h3>
+                    <p>Agrowisata petik buah stroberi segar serta edukasi pengolahan kopi arabika dan robusta dataran tinggi.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> 08.00 - 17.00 WITA</span>
+                        <span><i class="fas fa-seedling"></i> Ramah Keluarga</span>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-category="pendakian">
+                    <span class="badge">Jalur Rinjani</span>
+                    <h3>Gerbang Pendakian Sembalun</h3>
+                    <p>Salah satu jalur utama menuju Plawangan Sembalun, Danau Segara Anak, dan Puncak Gunung Rinjani.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> Sesuai Jadwal TNGR</span>
+                        <span><i class="fas fa-shield-alt"></i> Wajib Tiket & Guide</span>
+                    </div>
+                </article>
+
+                <article class="dest-card" data-category="bukit">
+                    <span class="badge">Bukit & Sunrise</span>
+                    <h3>Bukit Nanggi</h3>
+                    <p>Puncak bukit di sekitar Sembalun dengan pemandangan lembah pertanian dan perbukitan hijau yang tenang.</p>
+                    <div class="meta">
+                        <span><i class="fas fa-clock"></i> 05.00 - 18.00 WITA</span>
+                        <span><i class="fas fa-campground"></i> Area Camping</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="tips" class="section bg-soft">
+        <div class="container">
+            <div class="heading">
+                <h2>Tips Berkunjung ke Sembalun</h2>
+                <p>Persiapan sederhana agar perjalanan wisata alam tetap aman dan nyaman.</p>
+            </div>
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <i class="fas fa-temperature-low"></i>
+                    <h3>Siapkan Jaket Hangat</h3>
+                    <p>Suhu pagi dan malam di Sembalun cukup dingin, terutama di area bukit dan perkemahan.</p>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-sun"></i>
+                    <h3>Berangkat Pagi Hari</h3>
+                    <p>Datang sebelum matahari terbit untuk menikmati udara segar dan mengurangi peluang kabut menutup pemandangan.</p>
+                </div>
+                <div class="tip-item">
+                    <i class="fas fa-trash-alt"></i>
+                    <h3>Bawa Turun Sampah</h3>
+                    <p>Jaga kelestarian kawasan lereng Rinjani dengan membawa kembali sampah plastik dan sisa makanan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lokasi" class="section">
+        <div class="container">
+            <div class="heading">
+                <h2>Lokasi & Informasi Kawasan</h2>
+                <p>Akses darat dari Selong sekitar 1-1,5 jam perjalanan berkelok menuju lembah Sembalun.</p>
+            </div>
+            <div class="info-panel">
+                <div>
+                    <h3>Kawasan Sembalun, Lombok Timur</h3>
+                    <p>Terletak di ketinggian sekitar 1.000-1.200 mdpl di lembah kaki Gunung Rinjani, Nusa Tenggara Barat. Cocok untuk wisata keluarga, fotografi lanskap, dan pendakian.</p>
+                </div>
+                <div class="coord-box">
+                    <p><strong>Koordinat Pusat Lembah:</strong> -8.3625, 116.5350</p>
+                    <p><strong>Zona Waktu:</strong> WITA (UTC+8)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p><strong>SembalunAlam</strong> • Direktori Wisata Alam Sembalun</p>
+            <p>Hosted on GitHub Pages</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
